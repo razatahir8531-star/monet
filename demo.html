@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Monét Beauty Lounge Homepage</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4a0d0d", // Burgundy
+                        "primary-light": "#6b1f1f",
+                        "accent": "#D4AF37", // Gold
+                        "background-light": "#fbf8f8",
+                        "background-dark": "#201212",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#2a1a1a",
+                        "cream": "#F5F5DC",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "sm": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "9999px"
+                    },
+                    backgroundImage: {
+                        'gradient-gold': 'linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #C5A028 100%)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #b89628 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fade-in-up 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#1a0f0f] dark:text-gray-100 overflow-x-hidden antialiased">
+<div class="sticky top-0 z-50 w-full bg-[#fbf8f8]/95 dark:bg-[#201212]/95 backdrop-blur-md border-b border-[#e5d1d1] dark:border-[#3a2a2a] shadow-sm">
+<div class="px-4 lg:px-10 py-3 flex items-center justify-between max-w-[1440px] mx-auto">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary dark:text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">spa</span>
+</div>
+<h2 class="text-primary dark:text-white text-xl font-bold tracking-widest uppercase">Monét</h2>
+</div>
+<div class="hidden lg:flex flex-1 justify-end gap-8 items-center">
+<nav class="flex items-center gap-8">
+<a class="text-[#1a0f0f] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors uppercase tracking-wide" href="#">Home</a>
+<a class="text-[#1a0f0f] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors uppercase tracking-wide" href="#">About</a>
+<a class="text-[#1a0f0f] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors uppercase tracking-wide" href="#">Services</a>
+<a class="text-[#1a0f0f] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors uppercase tracking-wide" href="#">Gallery</a>
+<a class="text-[#1a0f0f] dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors uppercase tracking-wide" href="#">Contact</a>
+</nav>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded bg-primary hover:bg-primary-light transition-colors text-white text-sm font-bold h-10 px-6 tracking-wide shadow-md">
+                    Book Appointment
+                </button>
+</div>
+<div class="lg:hidden text-[#1a0f0f] dark:text-white">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</div>
+</div>
+</div>
+<div class="relative w-full min-h-[700px] lg:h-[85vh] flex flex-col items-center justify-center bg-[#4a0d0d] overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center bg-no-repeat bg-fixed" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAoz8webrrakShawcyKpW9RHHxVXevVmGFbXb3gJkQpEE40CCBaDKUalrp_WMabnFFhLPigZJGQpiXLAFsMbvP0pilRn4s7NHnOHMvVavqFpVJL9b2dpCB0C62fyfeNnbbZTtQBuI30paoDQaDJNaWu2ydGrmtnFAOlncHfL0Y8KWiXikp3oFB3_ac45VVIP5sVct1zbjlOhJF6NVZ2Jcv-cqsCNh01nlpFZYBoNkMrJMInhoSAHdAuWVEZCkC7KdT7bgRcnqmxcZPw');">
+</div>
+<div class="absolute inset-0 bg-[#4a0d0d]/40 mix-blend-multiply pointer-events-none"></div> 
+<div class="absolute inset-0 bg-black/30 pointer-events-none"></div> 
+<div class="relative z-10 flex flex-col items-center text-center px-4 max-w-5xl animate-fade-in-up mt-[-40px]">
+<span class="text-accent text-xs md:text-sm font-bold tracking-[0.3em] uppercase mb-6">
+                Welcome to Monét
+            </span>
+<h1 class="text-[#fbf8f8] text-4xl md:text-6xl lg:text-7xl font-light tracking-tight mb-8 leading-[1.1]">
+                Luxury Beauty, Aesthetics <br class="hidden sm:block"/> &amp; Dentistry <span class="block mt-2 font-display italic font-medium text-[#fbf8f8] opacity-90 text-3xl md:text-5xl">- All in One Place -</span>
+</h1>
+<p class="text-[#fbf8f8]/90 text-sm md:text-lg font-light max-w-2xl mb-12 leading-relaxed">
+                Experience the synergy of world-class aesthetics and advanced dentistry in a sanctuary designed for your comfort and confidence.
+            </p>
+<div class="flex flex-col sm:flex-row gap-5 w-full sm:w-auto">
+<button class="flex items-center justify-center bg-accent hover:bg-[#c5a028] text-primary text-sm md:text-base font-bold h-14 px-10 rounded transition-all duration-300 uppercase tracking-widest shadow-lg hover:shadow-accent/20">
+                    Book Appointment
+                </button>
+<button class="flex items-center justify-center bg-transparent border border-accent text-accent hover:bg-accent hover:text-primary text-sm md:text-base font-bold h-14 px-10 rounded transition-all duration-300 uppercase tracking-widest backdrop-blur-sm">
+                    Explore Services
+                </button>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full border-t border-white/10 bg-black/20 backdrop-blur-md">
+<div class="max-w-[1440px] mx-auto px-4 lg:px-10 py-6 flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-80 hover:opacity-100 transition-opacity duration-300">
+<div class="h-8 flex items-center gap-2 text-[#fbf8f8]">
+<span class="material-symbols-outlined text-accent">verified</span>
+<span class="font-bold text-xs md:text-sm tracking-[0.25em]">VOGUE</span>
+</div>
+<div class="h-8 flex items-center gap-2 text-[#fbf8f8]">
+<span class="material-symbols-outlined text-accent">hotel_class</span>
+<span class="font-bold text-xs md:text-sm tracking-[0.25em]">FORBES</span>
+</div>
+<div class="h-8 flex items-center gap-2 text-[#fbf8f8]">
+<span class="material-symbols-outlined text-accent">workspace_premium</span>
+<span class="font-bold text-xs md:text-sm tracking-[0.25em]">ELLE</span>
+</div>
+<div class="h-8 flex items-center gap-2 text-[#fbf8f8]">
+<span class="material-symbols-outlined text-accent">award_star</span>
+<span class="font-bold text-xs md:text-sm tracking-[0.25em]">ALLURE</span>
+</div>
+</div>
+</div>
+</div>
+<section class="py-20 px-4 bg-[#fbf8f8] dark:bg-[#201212]">
+<div class="max-w-[960px] mx-auto flex flex-col gap-12">
+<div class="text-center">
+<h3 class="text-accent text-sm font-bold tracking-[0.2em] uppercase mb-2">The Monét Difference</h3>
+<h2 class="text-[#1a0f0f] dark:text-white text-3xl md:text-4xl font-light leading-tight">The Gold Standard in Care</h2>
+<div class="w-16 h-[1px] bg-primary mx-auto mt-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group flex flex-col items-center text-center p-6 rounded-lg bg-white dark:bg-[#2a1a1a] border border-[#e5d1d1] dark:border-[#3a2a2a] shadow-sm hover:shadow-lg transition-all duration-300">
+<div class="mb-4 p-4 rounded-full bg-[#fcf5f5] dark:bg-[#3a2020] text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">medical_services</span>
+</div>
+<h3 class="text-lg font-bold text-[#1a0f0f] dark:text-white mb-2">Expert Practitioners</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">Board-certified specialists dedicated to your safety, delivering naturally beautiful results.</p>
+</div>
+<div class="group flex flex-col items-center text-center p-6 rounded-lg bg-white dark:bg-[#2a1a1a] border border-[#e5d1d1] dark:border-[#3a2a2a] shadow-sm hover:shadow-lg transition-all duration-300">
+<div class="mb-4 p-4 rounded-full bg-[#fcf5f5] dark:bg-[#3a2020] text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">biotech</span>
+</div>
+<h3 class="text-lg font-bold text-[#1a0f0f] dark:text-white mb-2">Advanced Technology</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">The latest FDA-approved treatments and state-of-the-art equipment for superior outcomes.</p>
+</div>
+<div class="group flex flex-col items-center text-center p-6 rounded-lg bg-white dark:bg-[#2a1a1a] border border-[#e5d1d1] dark:border-[#3a2a2a] shadow-sm hover:shadow-lg transition-all duration-300">
+<div class="mb-4 p-4 rounded-full bg-[#fcf5f5] dark:bg-[#3a2020] text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">diamond</span>
+</div>
+<h3 class="text-lg font-bold text-[#1a0f0f] dark:text-white mb-2">Luxury Concierge</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">A personalized journey from consultation to aftercare in our private, luxury lounge.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 bg-white dark:bg-[#1a0f0f]">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h3 class="text-accent text-sm font-bold tracking-[0.2em] uppercase mb-2">Our Expertise</h3>
+<h2 class="text-[#1a0f0f] dark:text-white text-3xl md:text-4xl font-light leading-tight">Curated Treatments</h2>
+</div>
+<a class="flex items-center gap-2 text-primary dark:text-white hover:text-accent transition-colors font-medium text-sm uppercase tracking-wider" href="#">
+                    View Full Menu <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+<a class="group relative h-80 overflow-hidden rounded" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Close up of woman receiving facial treatment" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCBbf1BYhY54VBVEka-CfVFEiqknekw6FsiJAVTrjowgtxKOsQhX7EjNlkRxyYUasxM4lbqXywwgsnScwTmwEm2xX23FwVAah1s0BEas1nbuKIeNoJb7EkqDemSPrhVBHJILZOG7s-s1FHtPKdMK_NGwKHj4fP8K8Cy0WWC91E2J22E4kKW-AHCSIwtV7WxhXg7j5K8IUvklfjrf07SNj3fLA6I-PDmMxsxGeVok-0hUvv1FIfADegM9qorfahEy9W0h3VX2DPLnaP_');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-70 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 text-center">
+<h3 class="text-white text-lg font-bold tracking-wide border-b border-transparent group-hover:border-accent inline-block pb-1 transition-all">Aesthetics</h3>
+</div>
+</a>
+<a class="group relative h-80 overflow-hidden rounded" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Bright white smile dental concept" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCwgVESroj0axpXJDgGc8AY3DROHbWEyb9xuzPxMa1WblF6hfKXVSkiNsFLqLSqK6eMA2tCk9f56qlCd5h7YxOzJ9Vu2RoU8OoANsBAAeo7O6Q1Cqijybe7hAu3XMY3MwEO_sTOXO5sE7FAvsWo-xVsUGJxHkLXd_1M9VwZIxuENIP85ZlxbGO6kiknxaGQ0CKYixKF2zOQtvu8T8gvte3yvbkuOjcBXxUdqSsBInU9pRpVElL8NiSbloke7BKna0aHkDp_VkIncz-U');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-70 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 text-center">
+<h3 class="text-white text-lg font-bold tracking-wide border-b border-transparent group-hover:border-accent inline-block pb-1 transition-all">Dentistry</h3>
+</div>
+</a>
+<a class="group relative h-80 overflow-hidden rounded" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Laser treatment machine in clinic" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-wyoHKI9OsIpVIRCDL0SaAz4ib9e76qSRQOVeW1Q2uaBfxdGIDgoT10kVS8wYuNIhM-j1K24rDoIBmsbq933BYv994tLMc0icP9RYoAlijjJZhlNtSi66ZKpStJHZ2Cwg_DV02LPgXUVKkFYdxvAMqOglvQNBn5TKhSLdLP6lK8u-qNVLuFFIEf9V5KXiZGq2ya6JwiD8r5ybKOyrrWXdze7yWT9RjO6pHdFUZgyKXY8DSabl8ktln7k0c_ydjqbuo9QQ9waFzBjq');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-70 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 text-center">
+<h3 class="text-white text-lg font-bold tracking-wide border-b border-transparent group-hover:border-accent inline-block pb-1 transition-all">Laser</h3>
+</div>
+</a>
+<a class="group relative h-80 overflow-hidden rounded" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Woman receiving IV drip therapy" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAztOuBdHKhvhCupcepSNtM6FIxSv4TFchOjRPKZG-cd-ACOZb7Sp19u6t5owJjzxEjUUba-yIU4nGEnNy9KXXOfKEeAS1s4GdcwYe_LLQsHQQRlUaVo2_7JhqODaJNSyvzE9MZiaKyAgYHLox1YcvExSmxgVMOzoIJxVGFWgt3hMIPFqN_4cA63BW3fGiRejnRkhCyU-azSsxxH8SVw0lOLdUgCaFX_lPODNrA-zleFC0zYme-ccUWGBIlyetCwZq0eQg_6UILW6Va');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-70 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 text-center">
+<h3 class="text-white text-lg font-bold tracking-wide border-b border-transparent group-hover:border-accent inline-block pb-1 transition-all">IV Therapy</h3>
+</div>
+</a>
+<a class="group relative h-80 overflow-hidden rounded" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Dermatologist examining skin" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBTbG3CK7Xn7pf-Atx5IE8__rXr6u7XZYbPnjUQmN0z08LPi5e4IKqG-u3E5_Kzt_MppUE0drutcGGOcK6PXOKbkgNoQoGRn8eC5zS_r0Tlg5x2_n7-VR18kW1rqVyL1PkldEoOCCcRo_efPOhRqfkmFiPKFqcm2Yum5s-ae19mRBFXx8uHwAGKRDKXOv16SN5M8SsQ1wmGY0H7xaXkT_ezINOdyPc1-CZ1Io8Bhv6_CmacAP7rPOB3ZrgFB4Pw25jHuQLzHOjwPRQ3');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-70 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 text-center">
+<h3 class="text-white text-lg font-bold tracking-wide border-b border-transparent group-hover:border-accent inline-block pb-1 transition-all">Skincare</h3>
+</div>
+</a>
+<a class="group relative h-80 overflow-hidden rounded" href="#">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Body contouring treatment session" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuANTiRc0vuHmKLb616ZAwGaUTi3tXSpgvHYlyvVVNw1YGuptLvfIAub8u95kctVFl_mhpfalQwg391bKlSG83x8i5kd7YBTRsY4GT6qoxi2FlQR-9xlk5QXEM4QVX8vC4HTTsMwZX0R_lQmBZr7JMSD2xd0XSDO2B9fur2pNV-zR4s_gxWqm4d71FWnmLSR_O5exR_l10N5-aA3pq6Zzs_uN7N7hgCFhUeaOVmTmRGtBOgSvhkjJJXpak5F3DQyvZB5-uZe34_Wppag');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-70 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 text-center">
+<h3 class="text-white text-lg font-bold tracking-wide border-b border-transparent group-hover:border-accent inline-block pb-1 transition-all">Body</h3>
+</div>
+</a>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 bg-[#fbf8f8] dark:bg-[#201212]">
+<div class="max-w-[1024px] mx-auto text-center">
+<h3 class="text-accent text-sm font-bold tracking-[0.2em] uppercase mb-2">Meet The Team</h3>
+<h2 class="text-[#1a0f0f] dark:text-white text-3xl md:text-4xl font-light leading-tight mb-12">World-Class Specialists</h2>
+<div class="flex flex-wrap justify-center gap-12">
+<div class="flex flex-col items-center gap-4 group">
+<div class="size-48 rounded-full overflow-hidden border-2 border-transparent group-hover:border-accent transition-colors p-1">
+<img alt="Dr. Sarah Johnson Headshot" class="w-full h-full object-cover rounded-full filter grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9GGTH4GGyYUoEsi0KEYwzOTbb6Yxf0cNkiVBbpkd0n0Cvv86EIf80zIYqrE2ql0s3SNY2QJWz4sbdADaC6sNMy3ncaJI3OKjuyFDOV_q6VPkDFlMT5I0JArtk3FModFhUhoDUamhloU_evCKRF9JgOr0tKFGtr-1BVh6ART_MlAaN4VB9WsTyS5GnHSC4-weHjN8Cwa_q16MokDMlEQaDDV-1IhkfeOqwV9HWQ6hvjUef-yv08drW-2F3xN1okB33XWd6ZUZdzWG2"/>
+</div>
+<div>
+<h4 class="text-lg font-bold text-[#1a0f0f] dark:text-white">Dr. Sarah Johnson</h4>
+<p class="text-accent text-sm font-medium uppercase tracking-wide">Cosmetic Dentist</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 group">
+<div class="size-48 rounded-full overflow-hidden border-2 border-transparent group-hover:border-accent transition-colors p-1">
+<img alt="Dr. Michael Chen Headshot" class="w-full h-full object-cover rounded-full filter grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-CQRXyTeNoAQe1dKiowawiOlB-u5J9SJaDCWvMDb4pIOt2GmOuBG0SrK6C14bGaPcBhHDBJiT0GltVcSsy50KXdgrb4Bkv-31ve3iqHff9Vr0KfE20x8RPL5m65qohYZuR7IRjerxCn6WnaQUW71vripfolpEI4MlYB9dQQqD8zp-1TUv2nNNUKFzF7eOverp3zXrSEiUpYYxTy0bbLIKHuDwSRanCXj9DjNpD1pciYqw9f110QOpE0icmVgbI2IOt3iHZJYYQlc1"/>
+</div>
+<div>
+<h4 class="text-lg font-bold text-[#1a0f0f] dark:text-white">Dr. Michael Chen</h4>
+<p class="text-accent text-sm font-medium uppercase tracking-wide">Dermatologist</p>
+</div>
+</div>
+<div class="flex flex-col items-center gap-4 group">
+<div class="size-48 rounded-full overflow-hidden border-2 border-transparent group-hover:border-accent transition-colors p-1">
+<img alt="Nurse Elena Rodriguez Headshot" class="w-full h-full object-cover rounded-full filter grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZXcwvsAjNVIdOHVlNot80ZNi7re75kjoXMSYc2pIVM9JRIxk5jQK0udWPZODXdBbeAE--vd98GQ-3yqmuABw2vuBxgDPYNQoiqJm8i1QS3mEArY-337i9nedbodrsjVHfBXkU9RctBMR3zJXDYk3zr4jiVm_rZpeLlqAe1jX4orWVq5jfeGMKcqewkjCs9pQbq6C-YiD8ANjHO9QUGsXTkItuNiftzx9Zc7Slld-3Z5PbxL-d3IzQ_ECLVUeWsWvsOlU-PzrITv_B"/>
+</div>
+<div>
+<h4 class="text-lg font-bold text-[#1a0f0f] dark:text-white">Elena Rodriguez, RN</h4>
+<p class="text-accent text-sm font-medium uppercase tracking-wide">Aesthetic Nurse</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 bg-white dark:bg-[#1a0f0f] relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
+<div class="max-w-[1200px] mx-auto relative z-10">
+<h2 class="text-center text-[#1a0f0f] dark:text-white text-3xl md:text-4xl font-light mb-16">Client Stories</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-[#fbf8f8] dark:bg-[#201212] p-8 rounded border border-gray-100 dark:border-[#3a2a2a] relative">
+<span class="material-symbols-outlined absolute top-6 left-6 text-4xl text-accent/20">format_quote</span>
+<div class="flex gap-1 text-accent mb-4 mt-6">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="text-gray-600 dark:text-gray-300 italic mb-6 relative z-10">"The level of care at Monét is unmatched. Dr. Sarah transformed my smile completely, and the process felt like a spa day rather than a dental visit."</p>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-gray-300" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBIn2qbopTnNQToo93w_UwNX0PqxP-xnNksX6mQaFBM7-N34RVMX-I7g9sEVikI4AoisS3Y1l3BTGqC9q7ORC6YAxNRQfUZp4ebiyNA3Q3vfPAcRh88Wl9SFKI_5pe4Tz4QengDRjyrr4mGwe1t6E99h8MFiNFFEgJWjtIC4xwCGZhP12TuRCrTgUR-LSMCZVMTzj99RCzJac89J9scV87R-A8iJbNciyFotjEdw-ORP9y1DsIQ0yQDBSMD-_4h_UyUe-uouwqkOCT4'); background-size: cover;"></div>
+<div>
+<p class="text-sm font-bold text-[#1a0f0f] dark:text-white">Rebecca S.</p>
+<p class="text-xs text-gray-500">Veneers Patient</p>
+</div>
+</div>
+</div>
+<div class="bg-[#fbf8f8] dark:bg-[#201212] p-8 rounded border border-gray-100 dark:border-[#3a2a2a] relative">
+<span class="material-symbols-outlined absolute top-6 left-6 text-4xl text-accent/20">format_quote</span>
+<div class="flex gap-1 text-accent mb-4 mt-6">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="text-gray-600 dark:text-gray-300 italic mb-6 relative z-10">"I've been to many clinics for Botox, but Elena's technique is superior. I look refreshed and natural, not frozen. Highly recommend!"</p>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-gray-300" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBS85Th3jWFVxEekQ9Z8XiWS1TDPOPljQEQpCsKAvstTU4le8zg_VYr4IutkrcIzmKYBzuT8gz_9egYtlXlOb7f3OZgSz7A1JcFfP8jRme4-N1T2U2XoH0WQAmWKms4JbE-l-QOh17NNb7Jf46TEZWgyW5otegMC48gLWfMNqo1tpKPk2Lgw4WB9zwynw96T2p45uTrBjhBr7zgncXmUl6k1hVGGS0qCQRiJ1tuUFuqKyitD12jzd0KkCAbIq-CmTRhfWHkJC131qop'); background-size: cover;"></div>
+<div>
+<p class="text-sm font-bold text-[#1a0f0f] dark:text-white">Jessica M.</p>
+<p class="text-xs text-gray-500">Aesthetics Patient</p>
+</div>
+</div>
+</div>
+<div class="bg-[#fbf8f8] dark:bg-[#201212] p-8 rounded border border-gray-100 dark:border-[#3a2a2a] relative">
+<span class="material-symbols-outlined absolute top-6 left-6 text-4xl text-accent/20">format_quote</span>
+<div class="flex gap-1 text-accent mb-4 mt-6">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<p class="text-gray-600 dark:text-gray-300 italic mb-6 relative z-10">"The facility is absolutely stunning and the staff make you feel like royalty. My skin has never looked better after their laser treatments."</p>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-gray-300" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDx3m47BUWtxYjfYGbgyhe4aOEe7P1k_hoc6UYxdTXI1LOsFOitu5YEJvxQIetMcOli9O8q2cXdoIA5zPZLS69nzucI1OuiGaPLv2_vrRMcUb_3Jx71_gQLSwG4dhlsO9E8qSopuFqnUzVo4yEhX-Tg06_w-yfxpMpd_ypTJy7iM2cSOMog8UgWt1Oy54dSRy1SMarjKQ7uEJdiZuYcpDBAMzZjRLP0R2BI9npZbRWarQzoEJSK_cawxWKZ0ydE3hLdpLHBurWsFnvy'); background-size: cover;"></div>
+<div>
+<p class="text-sm font-bold text-[#1a0f0f] dark:text-white">David L.</p>
+<p class="text-xs text-gray-500">Laser Patient</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-4 bg-[#fbf8f8] dark:bg-[#201212]">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex flex-col items-center mb-12">
+<h3 class="text-accent text-sm font-bold tracking-[0.2em] uppercase mb-2">Real Results</h3>
+<h2 class="text-[#1a0f0f] dark:text-white text-3xl md:text-4xl font-light mb-8">Transformations</h2>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="px-6 py-2 bg-primary text-white text-sm font-medium rounded-full transition-colors">All</button>
+<button class="px-6 py-2 bg-transparent text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-white text-sm font-medium rounded-full transition-colors">Teeth</button>
+<button class="px-6 py-2 bg-transparent text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-white text-sm font-medium rounded-full transition-colors">Injectables</button>
+<button class="px-6 py-2 bg-transparent text-gray-500 hover:text-primary dark:text-gray-400 dark:hover:text-white text-sm font-medium rounded-full transition-colors">Skin</button>
+</div>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-4 gap-4 space-y-4">
+<div class="break-inside-avoid relative group rounded overflow-hidden">
+<img alt="Close up of woman's eye and skin" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT8vcDr0dKy4jX53vy64NQjB4bICuHNa_isS2ne5zJsNaBDwhi4OkvVO2dQlmMEdvv5LaP0QjKzaJCJnutipfLhDxg1LjQEgry1xi3rMzlGqBuFH8FqigIpwVdxll-bOfY8HPFzE5jOsT6ZOJBywEn1mfLAYAiqJg64cDvWZp1ODgBaxcZbF83MFNPx-QyFLcLka8PBwfnBD4znrM11dcLoazv1OLh8skOkYW6iohOs-4y7CUQRntAYSY06JahKndoVYVThBG-FDg-"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">Under Eye Filler</span>
+</div>
+</div>
+<div class="break-inside-avoid relative group rounded overflow-hidden">
+<img alt="Perfect white teeth smile" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjwNv91bfi5pKDZ7JgJAQ_MeE7nVTNfJhbhlIMjSVjToQ9ADY85ma2aqhqay1tARHqV1zSl0IlrbVsm5ko0T3b-21UP1M6yEDRErRFD2khP0U2K3-Z-PxxfqtbQNU2UZ-YnzlyqddHV784Whv7nFnt7pS_7GQu4dM2hwt0Un7nAnKHgztFkHyLoC9B4sFVY9Xk4FdVg_h6Cgs_vY43onmDAlY0ojtso00zfe6YEk7lj92rY4UIBpf4yimXwJoG7mYyYhy1PSPVFoxV"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">Porcelain Veneers</span>
+</div>
+</div>
+<div class="break-inside-avoid relative group rounded overflow-hidden">
+<img alt="Woman profile with smooth skin" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC34e6WsgjLh8rLrFQfF94rBWlROIidNQa1MV1NH82Y-7wkxcVmYaop6dWB-Yg3qAGWdg4ZC9h2ThGoht7zgT-BLoZFdgMQoKueqYq78QVePWDxykvELofJ9h7DjB-aX5KmpSX8uDIetbPT6mFTz_30DPVvTeZiAmRUsU1j9YcPa7K1HsyeytoWpLrrJ8FIUb5YvN-FKYf4htVoYngKBq2pJn8M54vzD-LjGTLAtQSG5nqmbx0Pqc6miU4U0IbzgXveMH4eh1p1K4Wv"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">Jawline Contour</span>
+</div>
+</div>
+<div class="break-inside-avoid relative group rounded overflow-hidden">
+<img alt="Close up of lips" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_w1hapPwdnWJqV8EXmUnFxRe9akPwI8X5nNn0frBW93hOaQYJSWOvba1e7L0aXydOzLyOAY-qJIEgCES5LOWIkT6UgXtKveswEzo45pbefm1BKBbFjHj-D4ZY3CkJ_Ohv6Z89pwZ0dXOHLAPIkjGIRm5MteR7Eyt6ip7lB-zO-GxAYxnZDH9DyOGeN89aOppcWzQq8ZhQNwnjBwIczFxKUy3yMx1KjPn3wy6HZtjz3uXMHvhjtRdF2jh9kmfEWKOOekArsQyTlCMK"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">Lip Augmentation</span>
+</div>
+</div>
+<div class="break-inside-avoid relative group rounded overflow-hidden">
+<img alt="Woman after facial treatment" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcL9isPIr4oyrxDk718DCdZYGI8bRDgIUT4tT_JIGDME_zcvJ7Ci5hm1of_TkzKGD-B3hohy7mDEHomX4BrprPfeVfIgde_oRKG9J0HH6em-30sWc9jGL4CPoXmZbqr9BVto94EPMnqzKu1aKgMQXz8Ugyc1KeAUN3plGKda1oo7CMG8EasSoEdzAmrjvKK_sz-grAVy8IpRTyxORUuwrDXRCEm_W-aYBjg_0jidZOwk1RUrkeqU38mUXOsn1SsXftL-aDU0vinByb"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">Hydrafacial</span>
+</div>
+</div>
+<div class="break-inside-avoid relative group rounded overflow-hidden">
+<img alt="Dental implant procedure result" class="w-full h-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzOyB0bumDM8iefmsAk7uhtBQEBkvilAZwveRNNMmiS8tcMMdi3KVz75UrcTN55RRdJeX8pnauTk1pOecaiZqI9-vZc0_M1oze4KMwwEQc32GZaJXKF4wQ0PTguuaQPxz-lbmtGyI_wPCYvG79rBas3FHV1qM1k-ysosaEAhB4jLn-yf7mRgQ4tNh6RdpAJManUCNwu6RrYxUy4sR7nyPs85uNt3M7_SdFUivj9NvyGkRoc5uV9zLhfDWmpNsjiNIHOPxVIPnEGsqN"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white font-medium">Dental Implants</span>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm hover:text-primary-light transition-colors">
+                    View Full Gallery <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<footer class="bg-[#1a0f0f] text-white pt-20 pb-10 border-t border-[#3a2a2a]">
+<div class="max-w-[1440px] mx-auto px-4 lg:px-10">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent text-3xl">spa</span>
+<h2 class="text-2xl font-bold tracking-widest uppercase">Monét</h2>
+</div>
+<p class="text-gray-400 text-sm leading-relaxed">
+                        Where medical expertise meets luxury aesthetics. Redefining your beauty journey with precision, care, and elegance.
+                    </p>
+<div class="flex gap-4">
+<a class="text-gray-400 hover:text-white transition-colors" href="#"><span class="text-sm">IG</span></a>
+<a class="text-gray-400 hover:text-white transition-colors" href="#"><span class="text-sm">FB</span></a>
+<a class="text-gray-400 hover:text-white transition-colors" href="#"><span class="text-sm">TT</span></a>
+</div>
+</div>
+<div>
+<h3 class="text-white font-bold uppercase tracking-wider mb-6 text-sm">Explore</h3>
+<ul class="flex flex-col gap-4 text-sm text-gray-400">
+<li><a class="hover:text-accent transition-colors" href="#">Home</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">Services</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">Gallery</a></li>
+<li><a class="hover:text-accent transition-colors" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-bold uppercase tracking-wider mb-6 text-sm">Contact</h3>
+<ul class="flex flex-col gap-4 text-sm text-gray-400">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-accent text-lg">location_on</span>
+<span>123 Luxury Lane, Beverly Hills, CA 90210</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent text-lg">call</span>
+<span>+1 (555) 123-4567</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent text-lg">mail</span>
+<span>concierge@monetbeauty.com</span>
+</li>
+</ul>
+</div>
+<div>
+<h3 class="text-white font-bold uppercase tracking-wider mb-6 text-sm">Newsletter</h3>
+<p class="text-gray-400 text-sm mb-4">Subscribe for exclusive offers and beauty tips.</p>
+<div class="flex flex-col gap-3">
+<input class="bg-[#2a1a1a] border border-[#3a2a2a] text-white px-4 py-3 rounded text-sm focus:outline-none focus:border-accent w-full" placeholder="Your email address" type="email"/>
+<button class="bg-primary hover:bg-primary-light text-white font-bold uppercase text-xs tracking-wider py-3 px-4 rounded transition-colors w-full">
+                            Subscribe
+                        </button>
+</div>
+</div>
+</div>
+<div class="border-t border-[#2a1a1a] pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+<p>© 2023 Monét Beauty Lounge. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-gray-300" href="#">Privacy Policy</a>
+<a class="hover:text-gray-300" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
